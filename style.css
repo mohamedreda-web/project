@@ -1,0 +1,52 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background-color: cadetblue;
+  margin: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+li {
+  list-style: none;
+  margin: 10px 0;
+  background: #eee;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#taskInput {
+  width: 65%;
+  height: 30px;
+}
+
+.btn {
+  width: 30%;
+  height: 30px;
+  cursor: pointer;
+}
+
+/* موبايل صغير */
+@media (max-width: 320px) {
+  #taskInput {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
